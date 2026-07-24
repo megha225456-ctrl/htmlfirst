@@ -1,0 +1,17 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#221812"/>
+  <ellipse cx="400" cy="240" rx="120" ry="150" fill="#8a5a34"/>
+  <path d="M270 350 Q400 410 530 350 L560 600 L240 600 Z" fill="#6e3f24"/>
+  <g stroke="#d9a86a" stroke-width="3" opacity="0.6">
+    <line x1="250" y1="400" x2="550" y2="400"/>
+    <line x1="250" y1="440" x2="550" y2="440"/>
+    <line x1="250" y1="480" x2="550" y2="480"/>
+    <line x1="250" y1="520" x2="550" y2="520"/>
+    <line x1="290" y1="360" x2="290" y2="600"/>
+    <line x1="360" y1="360" x2="360" y2="600"/>
+    <line x1="440" y1="360" x2="440" y2="600"/>
+    <line x1="510" y1="360" x2="510" y2="600"/>
+  </g>
+  <ellipse cx="365" cy="215" rx="14" ry="18" fill="#221812"/>
+  <ellipse cx="440" cy="220" rx="14" ry="18" fill="#221812"/>
+</svg>

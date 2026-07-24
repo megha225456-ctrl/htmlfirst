@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art Display &middot; Lumen Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  
+</head>
+<body class="">
+  <div class="wall-texture"></div>
+  <nav class="navbar navbar-expand-md lumen-nav fixed-top">
+    <div class="container">
+      <a class="lumen-logo" href="index.html">LUMEN<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" style="border-color: rgba(185,141,75,0.4);">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMain">
+        <ul class="navbar-nav align-items-md-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Collection</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Log In</a></li>
+          <li class="nav-item"><a class="btn btn-brass btn-sm" href="signup.html">Join Lumen</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <header class="hero" style="padding: 6.5rem 0 2.5rem;">
+    <div class="hero-spot"></div>
+    <div class="container position-relative reveal is-visible">
+      <div class="eyebrow mb-3">The Full Collection</div>
+      <h1 class="display-serif mb-3" style="font-size: clamp(2.2rem, 4vw, 3.2rem);">Art Display</h1>
+      <p class="lede">Nine works, hung across three rooms. Filter by room, or scroll the whole wall from end to end. Pieces marked <em>On View</em> are currently displayed without an individual page &mdash; ask a docent (or check back soon).</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="d-flex flex-wrap gap-2 mb-5 reveal is-visible">
+      <button type="button" class="filter-pill active" data-filter="All">All</button>
+        <button type="button" class="filter-pill" data-filter="Abstract">Abstract</button>
+        <button type="button" class="filter-pill" data-filter="Landscape">Landscape</button>
+        <button type="button" class="filter-pill" data-filter="Portraiture">Portraiture</button>
+        
+    </div>
+
+    <div class="row g-4 pb-5">
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Abstract">
+          <a class="frame-card" href="chromatic-drift.html">
+            <div class="frame">
+              <img src="assets/chromatic-drift.svg" alt="Chromatic Drift by Elena Marsh">
+              <div class="wall-label">
+                <span class="accession">AC.2019.014 &middot; Abstract</span>
+                <p class="work-title">Chromatic Drift</p>
+                <p class="work-meta">Elena Marsh, 2019</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Abstract">
+          <a class="frame-card" href="fragmented-sky.html">
+            <div class="frame">
+              <img src="assets/fragmented-sky.svg" alt="Fragmented Sky by Noah Kim">
+              <div class="wall-label">
+                <span class="accession">AC.2022.031 &middot; Abstract</span>
+                <p class="work-title">Fragmented Sky</p>
+                <p class="work-meta">Noah Kim, 2022</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Abstract">
+          <a class="frame-card" href="#" onclick="return false;" tabindex="-1" aria-disabled="true">
+            <div class="frame">
+              <img src="assets/pulse.svg" alt="Pulse by Ingrid Voss">
+              <div class="wall-label">
+                <span class="accession">AC.2021.058 &middot; Abstract</span>
+                <p class="work-title">Pulse</p>
+                <p class="work-meta">Ingrid Voss, 2021</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Landscape">
+          <a class="frame-card" href="tidewater.html">
+            <div class="frame">
+              <img src="assets/tidewater.svg" alt="Tidewater by Marcus Bell">
+              <div class="wall-label">
+                <span class="accession">AC.2020.007 &middot; Landscape</span>
+                <p class="work-title">Tidewater</p>
+                <p class="work-meta">Marcus Bell, 2020</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Landscape">
+          <a class="frame-card" href="silent-orchard.html">
+            <div class="frame">
+              <img src="assets/silent-orchard.svg" alt="Silent Orchard by Kenji Watanabe">
+              <div class="wall-label">
+                <span class="accession">AC.2021.022 &middot; Landscape</span>
+                <p class="work-title">Silent Orchard</p>
+                <p class="work-meta">Kenji Watanabe, 2021</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Landscape">
+          <a class="frame-card" href="#" onclick="return false;" tabindex="-1" aria-disabled="true">
+            <div class="frame">
+              <img src="assets/highland-mist.svg" alt="Highland Mist by Sofia Reyes">
+              <div class="wall-label">
+                <span class="accession">AC.2023.045 &middot; Landscape</span>
+                <p class="work-title">Highland Mist</p>
+                <p class="work-meta">Sofia Reyes, 2023</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Portraiture">
+          <a class="frame-card" href="vessel-no-7.html">
+            <div class="frame">
+              <img src="assets/vessel-no-7.svg" alt="Vessel No. 7 by Amara Osei">
+              <div class="wall-label">
+                <span class="accession">AC.2018.003 &middot; Portraiture</span>
+                <p class="work-title">Vessel No. 7</p>
+                <p class="work-meta">Amara Osei, 2018</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Portraiture">
+          <a class="frame-card" href="#" onclick="return false;" tabindex="-1" aria-disabled="true">
+            <div class="frame">
+              <img src="assets/the-weaver.svg" alt="The Weaver by Diego Cruz">
+              <div class="wall-label">
+                <span class="accession">AC.2020.019 &middot; Portraiture</span>
+                <p class="work-title">The Weaver</p>
+                <p class="work-meta">Diego Cruz, 2020</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 gallery-item reveal" data-cat="Portraiture">
+          <a class="frame-card" href="#" onclick="return false;" tabindex="-1" aria-disabled="true">
+            <div class="frame">
+              <img src="assets/quiet-hour.svg" alt="Quiet Hour by Priya Nair">
+              <div class="wall-label">
+                <span class="accession">AC.2022.052 &middot; Portraiture</span>
+                <p class="work-title">Quiet Hour</p>
+                <p class="work-meta">Priya Nair, 2022</p>
+              </div>
+            </div>
+          </a>
+        </div>
+    </div>
+  </div>
+
+  <script>
+    const pills = document.querySelectorAll('.filter-pill');
+    const items = document.querySelectorAll('.gallery-item');
+    pills.forEach(p => p.addEventListener('click', () => {
+      pills.forEach(x => x.classList.remove('active'));
+      p.classList.add('active');
+      const f = p.dataset.filter;
+      items.forEach(it => {
+        const show = (f === 'All' || it.dataset.cat === f);
+        it.style.display = show ? '' : 'none';
+      });
+    }));
+  </script>
+
+  <footer class="lumen-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="font-mono">&copy; 2026 LUMEN GALLERY &mdash; a curated collection, always free to walk through.</div>
+      <div class="d-flex gap-3">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Collection</a>
+        <a href="login.html">Log In</a>
+        <a href="signup.html">Join</a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>

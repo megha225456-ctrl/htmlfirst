@@ -1,0 +1,14 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qh-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b2440"/>
+      <stop offset="100%" stop-color="#181428"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#qh-bg)"/>
+  <ellipse cx="420" cy="200" rx="95" ry="115" fill="#6c5a8c"/>
+  <path d="M330 280 Q420 340 520 280 Q560 460 500 600 L340 600 Q290 460 330 280 Z" fill="#4c3f6b"/>
+  <path d="M330 280 Q250 380 260 520" stroke="#4c3f6b" stroke-width="40" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="150" cy="140" r="30" fill="#efe3c0" opacity="0.5"/>
+  <circle cx="200" cy="100" r="14" fill="#efe3c0" opacity="0.3"/>
+</svg>

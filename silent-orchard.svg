@@ -1,0 +1,26 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="so-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9c9c9"/>
+      <stop offset="100%" stop-color="#f3e6d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#so-sky)"/>
+  <rect y="420" width="800" height="180" fill="#cdd8a8"/>
+  <g opacity="0.9">
+    <circle cx="140" cy="330" r="70" fill="#8fae6a"/>
+    <rect x="132" y="380" width="16" height="70" fill="#7a5c3e"/>
+    <circle cx="300" cy="290" r="90" fill="#9db878"/>
+    <rect x="290" y="360" width="18" height="90" fill="#6f4f34"/>
+    <circle cx="480" cy="320" r="75" fill="#86a55f"/>
+    <rect x="472" y="375" width="16" height="75" fill="#7a5c3e"/>
+    <circle cx="640" cy="280" r="95" fill="#a4c186"/>
+    <rect x="630" y="355" width="18" height="95" fill="#6f4f34"/>
+  </g>
+  <g opacity="0.55">
+    <circle cx="120" cy="310" r="8" fill="#e79fa3"/>
+    <circle cx="160" cy="345" r="7" fill="#e79fa3"/>
+    <circle cx="470" cy="300" r="8" fill="#f0b8a8"/>
+    <circle cx="500" cy="335" r="7" fill="#f0b8a8"/>
+  </g>
+</svg>

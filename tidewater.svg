@@ -1,0 +1,23 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tw-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fa9b8"/>
+      <stop offset="100%" stop-color="#dcd0bd"/>
+    </linearGradient>
+    <linearGradient id="tw-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d5f6e"/>
+      <stop offset="100%" stop-color="#1c3038"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#tw-sky)"/>
+  <circle cx="600" cy="200" r="70" fill="#f3e2b8" opacity="0.85"/>
+  <rect y="260" width="800" height="340" fill="url(#tw-sea)"/>
+  <g opacity="0.35" stroke="#dfe7e2" stroke-width="2" fill="none">
+    <path d="M0 320 Q200 300 400 320 T800 320"/>
+    <path d="M0 380 Q200 355 400 380 T800 380"/>
+    <path d="M0 450 Q200 420 400 450 T800 450"/>
+    <path d="M0 520 Q200 495 400 520 T800 520"/>
+  </g>
+  <polygon points="0,260 130,180 260,260" fill="#4a6470" opacity="0.7"/>
+  <polygon points="230,260 340,200 460,260" fill="#5c7883" opacity="0.6"/>
+</svg>

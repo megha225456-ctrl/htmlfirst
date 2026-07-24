@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fragmented Sky &middot; Lumen Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  
+</head>
+<body class="">
+  <div class="wall-texture"></div>
+  <nav class="navbar navbar-expand-md lumen-nav fixed-top">
+    <div class="container">
+      <a class="lumen-logo" href="index.html">LUMEN<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" style="border-color: rgba(185,141,75,0.4);">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMain">
+        <ul class="navbar-nav align-items-md-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Collection</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Log In</a></li>
+          <li class="nav-item"><a class="btn btn-brass btn-sm" href="signup.html">Join Lumen</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <div class="container" style="padding-top: 6.5rem;">
+    <nav class="reveal is-visible mb-4" style="font-family: var(--font-mono); font-size:0.72rem; letter-spacing:0.06em; color: var(--stone-dk); text-transform:uppercase;">
+      <a href="index.html" style="color: var(--stone-dk); text-decoration:none;">Home</a>
+      <span class="mx-2">/</span>
+      <a href="gallery.html" style="color: var(--stone-dk); text-decoration:none;">Collection</a>
+      <span class="mx-2">/</span>
+      <span class="text-brass">Fragmented Sky</span>
+    </nav>
+
+    <div class="row g-5 align-items-start mb-5">
+      <div class="col-lg-7 reveal is-visible">
+        <div class="detail-image-wrap">
+          <img src="assets/fragmented-sky.svg" alt="Fragmented Sky by Noah Kim">
+        </div>
+      </div>
+      <div class="col-lg-5 reveal is-visible">
+        <div class="detail-plaque">
+          <span class="cat-chip">Abstract</span>
+          <span class="accession d-block mt-1">AC.2022.031</span>
+          <h1>Fragmented Sky</h1>
+          <p class="by-line">Noah Kim <span class="yr">&middot; 2022</span></p>
+          <p class="desc mb-4">Kim works from photographs of skylines taken through broken glass, then rebuilds the image as a set of hard-edged planes rather than a faithful likeness. Fragmented Sky takes its structure from a cracked windshield photographed after a hailstorm in Busan; each facet of the composition corresponds to a shard in the original image, scaled and re-coloured by hand. The result reads at once as a dusk skyline and as pure abstraction, depending on how far back you stand.</p>
+
+          <div class="spec-row"><span class="k">Medium</span><span class="v">Oil on panel</span></div>
+          <div class="spec-row"><span class="k">Dimensions</span><span class="v">100 × 75 cm</span></div>
+          <div class="spec-row"><span class="k">Year</span><span class="v">2022</span></div>
+          <div class="spec-row"><span class="k">Room</span><span class="v">Abstract</span></div>
+
+          <a href="gallery.html" class="btn btn-outline-brass mt-4">&larr; Back to Collection</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <section class="section pb-5">
+    <div class="container">
+      <div class="reveal mb-4">
+        <div class="similar-heading mb-2">Nearby on the Wall</div>
+        <h2 class="display-serif" style="font-size:1.8rem;">More from Abstract</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-4 reveal">
+          <a class="frame-card" href="chromatic-drift.html">
+            <div class="frame">
+              <img src="assets/chromatic-drift.svg" alt="Chromatic Drift by Elena Marsh">
+              <div class="wall-label">
+                <span class="accession">AC.2019.014</span>
+                <p class="work-title">Chromatic Drift</p>
+                <p class="work-meta">Elena Marsh, 2019</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-md-4 reveal">
+          <a class="frame-card" href="gallery.html">
+            <div class="frame">
+              <img src="assets/pulse.svg" alt="Pulse by Ingrid Voss">
+              <div class="wall-label">
+                <span class="accession">AC.2021.058</span>
+                <p class="work-title">Pulse</p>
+                <p class="work-meta">Ingrid Voss, 2021</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="lumen-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="font-mono">&copy; 2026 LUMEN GALLERY &mdash; a curated collection, always free to walk through.</div>
+      <div class="d-flex gap-3">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Collection</a>
+        <a href="login.html">Log In</a>
+        <a href="signup.html">Join</a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>
